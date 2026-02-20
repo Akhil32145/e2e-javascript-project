@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Task Manager</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="e2e_JavaScript.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <h1>✨ Task Manager</h1>
+
+        <!-- Input Section -->
+        <div class="form">
+            <input 
+                type="text" 
+                id="titleInput" 
+                placeholder="Enter your task..." 
+            >
+            <button id="addBtn">Add</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            Total: <span id="total">0</span> |
+            Completed: <span id="completed">0</span>
+        </div>
+
+        <!-- Task List -->
+        <div id="taskList"></div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="e2e_JavaScript.js"></script>
+
+</body>
+</html>
